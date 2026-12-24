@@ -1,4 +1,4 @@
-const states = ["idle", "held", "running"];
+// const states = ["idle", "held", "running"];
 let timerState = "idle";
 let startToHeld = null;
 let timerStart = null
@@ -6,6 +6,7 @@ let timerStart = null
 let latestTime = 0;
 
 document.addEventListener("keydown", function (event) {
+  event.preventDefault();
   if (event.repeat) return;
   if (event.code === "Space") {
     if (timerState === "idle") {
@@ -20,6 +21,7 @@ document.addEventListener("keydown", function (event) {
 });
 
 document.addEventListener("keyup", function (event) {
+  event.preventDefault();
   if (event.repeat) return;
   if (event.code === "Space" && timerState === "held") {
     if (performance.now() - startToHeld >= 500) {
