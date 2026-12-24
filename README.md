@@ -5,3 +5,48 @@ CubeTrain is an app that is intended to be an almost fully customizable app for 
 I am personally building CubeTrain as a project that I enjoy developing, connecting development to my interest of speedcubing. I also envision the finished version of CubeTrain to be my ideal cubing app.
 
 The app is currently in extremely early development, and I hope that, unlike my other projects, I can continue to develop this app without getting burnt out.
+
+# INSTRUCTIONS TO RUN
+
+# Method 1 - Github Pages
+For latest version on the main branch, the easiest way to compile is to go to <a href="https://sguha36.github.io/CubeTrain">this link.</a>
+To view source code, or run a different branch, first clone this repository using 
+```
+git clone https://github.com/SGuha36/CubeTrain.git
+cd CubeTrain
+```
+
+# Method 2 - Python
+```
+python -m http.server 6250
+```
+or if on MacOS or Linux based operating systems
+```
+python3 -m http.server 6250
+```
+and go to <a href="https://localhost:6250">this link.</a>
+<i>Note: This requires prior installation of Python 3.0 or a later version.
+
+# Method 3 - Node.js
+Windows
+```
+winget install OpenJS.NodeJS.LTS
+```
+
+MacOS/Linux
+```
+curl -o- https://githubusercontent.com | bash
+export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+nvm install --lts
+```
+Then
+```
+npm install
+```
+
+And finally
+```
+npm run dev
+```
+
+*(Note: I recommend method 1 or 2, because method 3 unnessecarily eats up RAM)*
