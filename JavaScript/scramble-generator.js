@@ -14,7 +14,6 @@ const faceNames = {
     5: "F",
     6: "B"
 };
-console.log("JS loaded btw")
 
 function generateScramble() {
     let lastMove = -1;
