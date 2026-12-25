@@ -28,7 +28,7 @@ or if on MacOS or Linux based operating systems
 python3 -m http.server 6250
 ```
 and go to <a href="https://localhost:6250">this link.</a>
-<i>Note: This requires prior installation of Python 3.0 or a later version.
+<i>Note: This requires prior installation of Python 3.0 or a later version.</i>
 
 # Method 3 - Node.js
 
