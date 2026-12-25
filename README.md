@@ -10,13 +10,16 @@ The app is currently in extremely early development, and I hope that, unlike my 
 
 # Method 1 - Github Pages
 For latest version on the main branch, the easiest way to compile is to go to <a href="https://sguha36.github.io/CubeTrain">this link.</a>
+
+# Method 2 - Python
 To view source code, or run a different branch, first clone this repository using 
 ```
 git clone https://github.com/SGuha36/CubeTrain.git
 cd CubeTrain
 ```
 
-# Method 2 - Python
+Then run
+
 ```
 python -m http.server 6250
 ```
@@ -28,23 +31,31 @@ and go to <a href="https://localhost:6250">this link.</a>
 <i>Note: This requires prior installation of Python 3.0 or a later version.
 
 # Method 3 - Node.js
-Windows
+
+Just like in method 2, first run
+```
+git clone https://github.com/SGuha36/CubeTrain.git
+cd CubeTrain
+```
+
+Then for Windows
 ```
 winget install OpenJS.NodeJS.LTS
 ```
 
-MacOS/Linux
+Or if on MacOS/Linux
 ```
 curl -o- https://githubusercontent.com | bash
 export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 nvm install --lts
 ```
-Then
+
+Then run
 ```
 npm install
 ```
 
-And finally
+And finally, run
 ```
 npm run dev
 ```
