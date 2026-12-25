@@ -29,3 +29,14 @@ python3 -m http.server 6250
 ```
 and go to <a href="https://localhost:6250">this link.</a>
 <i>Note: This requires prior installation of Python 3.0 or a later version.</i>
+
+
+# Development Roadmap
+
+Currently, the app features just a timer activated by the space bar, and a random scramble generator. What I plan on making in the near future is as follows:
+
+<ul>
+  <li>Implement the website storing your times in localStorage</li>
+  <li>Display all past times in a table</li>
+  <li>Beautify the website using CSS (presently just a light blue background and centered.)
+</ul>
