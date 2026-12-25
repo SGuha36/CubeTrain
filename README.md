@@ -29,35 +29,3 @@ python3 -m http.server 6250
 ```
 and go to <a href="https://localhost:6250">this link.</a>
 <i>Note: This requires prior installation of Python 3.0 or a later version.</i>
-
-# Method 3 - Node.js
-
-Just like in method 2, first run
-```
-git clone https://github.com/SGuha36/CubeTrain.git
-cd CubeTrain
-```
-
-Then for Windows
-```
-winget install OpenJS.NodeJS.LTS
-```
-
-Or if on MacOS/Linux
-```
-curl -o- https://githubusercontent.com | bash
-export NVM_DIR="$HOME/.nvm" && [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-nvm install --lts
-```
-
-Then run
-```
-npm install
-```
-
-And finally, run
-```
-npm run dev
-```
-
-*(Note: I recommend method 1 or 2, because method 3 unnessecarily eats up RAM)*
