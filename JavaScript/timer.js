@@ -10,9 +10,9 @@ let latestTime = 0;  // This is the latest time the user got, 0 if the user does
 let timeElement = document.getElementById("time"); // The <h1> element in the html with the id "time"
 
 document.addEventListener("keydown", function (event) {
-  event.preventDefault(); // Prevents spacebar from scrolling the page
   if (event.repeat) return; // Prevents this function from being called every frame the space bar is pressed, only called when the last frame didn't have space pressed.
   if (event.code === "Space") {
+    event.preventDefault(); // Prevents spacebar from scrolling the page
     if (timerState === "idle") {
       timerState = "held"; // Changes state to held.
       startToHeld = performance.now(); // Sets startToHeld to the current time
@@ -26,9 +26,9 @@ document.addEventListener("keydown", function (event) {
 });
 
 document.addEventListener("keyup", function (event) {
-  event.preventDefault(); // Prevents spacebar from scrolling the page
   if (event.repeat) return; // Prevents this function from being called every frame the space bar is pressed, only called when the last frame didn't have space pressed.
   if (event.code === "Space" && timerState === "held") {
+    event.preventDefault(); // Prevents spacebar from scrolling the page
     if (performance.now() - startToHeld >= 500) { // If the space bar is released after having been held for more than 500 ms, start the timer.
       timerState = "running";
       timerStart = performance.now();
