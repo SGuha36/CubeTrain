@@ -19,7 +19,7 @@ document.addEventListener("keydown", function (event) {
     }
     else if (timerState === "running") { // This block stops the timer
       timerState = "idle";
-      latestTime = (performance.now() - timerStart / 1000).toFixed(2); // Saves time to two decimal places.
+      latestTime = ((performance.now() - timerStart) / 1000).toFixed(2); // Saves time to two decimal places.
       times.push(latestTime);
     }
   }
